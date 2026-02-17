@@ -37,13 +37,11 @@ This project demonstrates practical experience with Microsoft Cloud resources, s
 
 <h2>Lessons Learned: </h2>
 
-- <b2> "Break-Glass" Account: During implementation, I learned the critical importance of excluding an emergency access account from CA policies to prevent a total lockout.  
-</b2>
-
+- <b2> Break-Glass Account: During implementation, I learned the critical importance of excluding an emergency access account from CA policies to prevent a total lockout.  
+</b2></b2>
 - <b2> User Friction vs Security: Moving to passwordless increases security but requires a "Phased Rollout" to ensure users understand how to use the Authenticator app without confusion. </b2>
-
 - <b2> Legacy Protocols are the Weakest Link: Blocking legacy authentication immediately stopped 75% of automated "password spray" attempts in the audit logs. </b2>
-
 - <b2> SSPR: Configuring SSPR for users helped reduce the task load on helpdesk administrators, allowing them to focus on more important security tasks. </b2>
+
 </b2>
-</b2>
+
