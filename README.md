@@ -45,3 +45,4 @@ This project demonstrates practical experience with Microsoft Cloud resources, s
 
 </b2>
 
+For a detailed breakdown of the technical implementation, specific configurations, and in-depth analysis, please refer to the [Full Project Report](https://github.com/TaiwoG1/EntraIDiam/blob/main/Entra%20ID%20IAM%20Project.pdf) <br />
